@@ -52,10 +52,10 @@ export function PriceTable({ assets, fee, tableRef }: Props) {
     >
       <colgroup>
         <col style={{ width: '5%' }} />
-        <col style={{ width: '24%' }} />
-        <col style={{ width: '15%' }} />
+        <col style={{ width: '22%' }} />
+        <col style={{ width: '20%' }} />
         <col style={{ width: '13%' }} />
-        <col style={{ width: '13%' }} />
+        <col style={{ width: '10%' }} />
         <col style={{ width: '14%' }} />
         <col style={{ width: '16%' }} />
       </colgroup>
@@ -76,7 +76,7 @@ export function PriceTable({ assets, fee, tableRef }: Props) {
           <th rowSpan={2} style={head}>Tên tài sản</th>
           <th rowSpan={2} style={head}>Mục đích sử dụng đất</th>
           <th rowSpan={2} style={head}>Diện tích<br />(m2)</th>
-          <th rowSpan={2} style={head}>CLSDCL %</th>
+          <th rowSpan={2} style={{ ...head, whiteSpace: 'nowrap' }}>CLSDCL %</th>
           <th colSpan={2} style={head}>Giá trị thị trường</th>
         </tr>
         <tr>
